@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	             <!------------FEVICON--------------->
+
+	<link rel="shortcut-icon" type="image/" href="assets/img/favicon.png">
+
+	           <!---------------REMIXICON---------------------->
+
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.5.0/remixicon.css">
+
+	              <!----------------CSS--------------------->
+
+	<link rel="stylesheet" type="text/css" href="Assets/CSS/Style.css">
+
+	             <!--------------CSS SWIPER---------------------->
+
+	<link rel="stylesheet"href="Assets\CSS\swiper-bundle.min.css">
+
+
+	<title>  Grocery Store website </title>
+</head>
+<body>
+
+	          <!------------HEADER---------------------->
+	<header class="header" id="header">
+		<nav class="nav container">
+			<a href="Index1.html#header" class="nav__logo">
+                <img src="Assets\img\logo.png" style="height: 40px; vertical-align: middle;" >
+                <span>Grocery</span>
+			</a>
+
+			<div class="nav__menu">
+				<ul class="nav__list">
+					<li class="nav__item">
+						<a href="#home" class="nav__Link active-link">
+							<i class="ri-home-line"></i>
+
+							<span>Home</span>
+						</a>
+					</li>
+
+					<li class="nav__item">
+						<a href="#featured" class="nav__Link">
+							<i class="ri-book-3-line"></i>
+
+							<span>Featured</span>
+						</a>
+					</li>
+
+					<li class="nav__item">
+						<a href="#discount" class="nav__Link">
+							<i class="ri-price-tag-3-line"></i>
+
+							<span>Discount</span>
+						</a>
+					</li>
+
+					<li class="nav__item">
+						<a href="#new" class="nav__Link">
+							<i class="ri-bookmark-line"></i>
+
+							<span>New items</span>
+						</a>
+					</li>
+
+					<li class="nav__item">
+						<a href="#testimonial" class="nav__Link">
+							<i class="ri-message-fill"></i>
+
+							<span>Testimonial</span>
+						</a>
+					</li>
+					
+				</ul>
+				
+			</div>
+			<div class="nav__actions">
+
+				<!--------SEARCH BUTTON------->
+
+				<i class="ri-search-line  search-button" id="search-button"></i>
+
+				<!--------------Login button------>
+
+				<i class="ri-user-line  login-button" id="login-button"></i>
+
+<!-----------THEME-------->
+				
+				<i class="ri-moon-line change-theme" id="theme-button"></i>
+
+
+			</div>
+		</nav>
+		
+	</header>
+
+	           <!-------------SEARCH---------------->
+
+	<div class="search" id="Search-Content">
+		<form action="" class="search__form">
+
+			<i class="ri-search-2-line  search__icon"></i>
+			
+			<input type="search" placeholder="What are you looking for?" class="search__input">
+			
+		</form>
+		
+		<i class="ri-close-line  search__close" id="search-close"></i>
+
+	</div>
+
+	<!--------------Login button------>
+
+<div class="login-grid" id="login-content" >
+
+		<form action="" class="login__form grid">
+			<h3 class="login__title">
+
+Log In
+
+			</h3>
+
+			<div class="login__group grid">
+
+				<div>
+				<label for="login-email" class="login__label">Email
+					
+				</label>
+				<input type="email" placeholder="Write Your Email" name="" id="login-email" class="login__input">	
+				</div>
+
+				<div>
+				<label for="login-pass" class="login__label"> Password
+					
+				</label>
+				<input type="Password" placeholder="Enter Your Password" name="" id="login-pass" class="login__input">	
+				</div>
+				
+			</div>
+
+			<div>
+				
+				<span class="login_signup">
+					You do not have an account? <a href="#"> Sign Up </a>
+				</span>
+
+				<a href="#" class="login_forgot"> You forget your password 
+				</a>
+
+				<button type="submit" class="login__button button"> Log In</button>
+
+			</div>
+		</form>
+
+		<i class="ri-close-line login__close" id="login-close" style="top: 40px;  left: 330px;"></i>
+		
+	</div>
+
+
+
+
+
+
+
+				<i class="ri-user-line  login-button" id="login-button"></i>
+
+				<br><br><br><br><br><br><br>
+
+           <!---------Cart items---------->
+
+           <div class="small-container cart-page">
+           	<table>
+           		<tr>
+           			<th>Product</th>
+           			<th>Quantity</th>
+           			<th>Total</th>
+           		</tr>
+
+           		<tr>
+           			<td>
+           				<div class="cart-info">
+           					<img src="Assets\img\potato.jpeg" class="Lord-img">
+           					<div>
+           						<b>Potato</b>
+           						<br>
+           						<small>₹25/kg</small>
+           						<br>
+           						<a href="">Remove</a>
+           					</div>
+           				</div>
+
+           			</td>
+           			<td><input type="number" value="1"></td>
+           			<td>₹25/kg</td>
+           		</tr>
+
+           	</table>
+           	
+
+           	<div class="total-price">
+           		
+           		<table>
+           			<tr>
+           				<td>Total</td>
+           				<td>₹25/kg</td>
+           			</tr>
+
+           			<tr>
+           				<td>Tax</td>
+           				<td>₹0.5</td>
+           			</tr>
+
+           			<tr>
+           				<td>Total</td>
+           				<td>₹25.5</td>
+
+           				
+           			</tr>
+                        
+
+           		</table>
+
+
+           	</div>
+
+
+           	<br>
+           	
+           	
+           </div>
+
+           <a href="pay.html">
+           			<button type="submit" style="background-color: #ff523b; border: 2px solid black; width: 200px; height: 60px; color: white; position: relative; left: 50px;"> 
+
+           		
+           		 <b> Pay Now</b>
+
+           	
+           </button></a>
+     
+
+          
+
+
+           <br> <br> <br> <br>
+               <!-------------FOOTER-------------->
+
+      <footer class="Footer">
+      	<div class="footer__container container grid">
+      		<div>
+      			<a href="#" class="footer__logo">
+      				<i class="ri-book-3-line"></i>Grocery
+      			</a>
+
+      			<p class="footer__description">
+					Get updates on fresh stocks,<br>
+					seasonal discounts<br>
+					and more.
+      			</p>
+      		</div>
+
+      		<div class="footer__data grid">
+      			
+      			<div>
+      				<h3 class="footer__title">About</h3>
+
+      				<ul class="footer__links">
+      					
+      					<li>
+      						<a href="#" class="footer__link">Awards</a>
+      					</li>
+
+      					<li>
+      						<a href="#" class="footer__link">FAQs</a>
+      					</li>
+
+      					<li>
+      						<a href="#" class="footer__link">Privacy policy</a>
+      					</li>
+
+      					<li>
+      						<a href="#" class="footer__link">Terms of services</a>
+      					</li>
+      				</ul>
+
+      			</div>
+
+      			<div>
+      				<h3 class="footer__title">Company</h3>
+
+      				<ul class="footer__links">
+      					
+      					<li>
+      						<a href="#" class="footer__link">Blogs</a>
+      					</li>
+
+      					<li>
+      						<a href="#" class="footer__link">Community</a>
+      					</li>
+
+      				
+      					<li>
+      						<a href="#" class="footer__link">Help center</a>
+      					</li>
+      				</ul>
+
+      			</div>
+
+      			<div>
+      				<h3 class="footer__title">Contact</h3>
+
+      				<ul class="footer__links">
+      					<li>
+      						<address class="footer__info">
+      						Gulzarbagh Patna-07
+      						</address>
+      					</li>
+
+      					<li>
+      						<address class="footer__info">
+      							ammani6202380594@gmail.com<br>
+      							8575218318
+      						</address>
+      					</li>
+      					
+      					
+      				</ul>
+
+      			</div>
+
+      			<div>
+      				<h3 class="footer__title">Social</h3>
+
+      				<div class="footer__social">
+      					<a href="https://www.facebook.com/" target="_blank" class="footer__social-link">
+      						<i class="ri-facebook-circle-line"></i>
+      					</a>
+      					
+      						<a href="https://www.instagram.com/" target="_blank" class="footer__social-link">
+      							<i class="ri-instagram-line"></i>
+      						</a>
+      					
+      						<a href="https://twitter.com/" target="_blank" class="footer__social-link">
+      							<i class="ri-twitter-x-line"></i>
+      						</a>
+      					
+      				</div>
+
+      			</div>
+      		</div>
+
+      	</div>
+
+      	<span class="footer__copy">
+      		&#169; All Rights Reserved By 
+      	</span>
+  	
+      </footer>
+
+      <!=============SCROLL UP===============>
+
+      	<a href="#" class="scrollup" id="scroll-up">
+      		<i class="ri-arrow-up-fill"></i>
+      	</a>
+
+              <!-------------SCROLLREVEAL-------------->
+
+  <script type="text/javascript" src="Assets/js/scrollreveal.min.js">
+  	
+  </script>
+
+              <!-------------SWIPER JS-------------->
+
+  <script src="Assets\js\swiper-bundle.min.js">
+  	
+  </script>
+
+              <!-------------MAIN JS-------------->
+
+  <script src="assets/js/main.js">
+  	
+  </script>
+
+
+</body>
+</html>
